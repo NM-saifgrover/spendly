@@ -69,6 +69,47 @@
 
 .lp-btn:hover { background: #333; }
 
+button.lp-btn { border: none; font-family: inherit; cursor: pointer; }
+
+/* Video modal */
+
+.lp-modal {
+    margin: auto;
+    width: min(800px, 92vw, 140vh);
+    padding: 0;
+    border: none;
+    background: transparent;
+    overflow: visible;
+}
+
+.lp-modal::backdrop { background: rgba(0,0,0,0.75); }
+
+.lp-modal-box { position: relative; }
+
+.lp-modal-video {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border: none;
+    border-radius: 12px;
+    background: #000;
+}
+
+.lp-modal-close {
+    position: absolute;
+    right: 0;
+    bottom: calc(100% + 8px);
+    width: 36px;
+    height: 36px;
+    border: none;
+    border-radius: 50%;
+    background: #fff;
+    color: #111;
+    font-size: 22px;
+    line-height: 1;
+    cursor: pointer;
+}
+
 .lp-preview {
     max-width: 667px;
     margin: 49px auto 0;
